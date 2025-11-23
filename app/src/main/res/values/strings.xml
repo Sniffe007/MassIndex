@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Вычисление массы</string>
+    <string name="Massa">Введите вес(кг):</string>
+    <string name="height">Введите рост(см):</string>
+    <string name="MassCalculation">Вычислить массу(кг)</string>
+    <string name="result">Результат:</string>
+</resources>
